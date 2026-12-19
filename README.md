@@ -14,3 +14,8 @@ Les photos de l'équipe vont dans le dossier `assets/` (puis écris leur nom dan
 
 ## Donner l'accès à d'autres personnes
 Settings > Collaborators (ou, mieux, crée une « Organisation » GitHub gratuite et ajoute des membres avec le rôle « Write »). Pour plus de sécurité : active la protection de la branche `main` pour que les changements passent par une validation.
+
+## Nouveautés du design
+- Image de fond de l'accueil : mets une photo dans `assets/` et écris son nom dans `heroImage` (data.js).
+- Chiffres clés de l'accueil : section `stats` de data.js (remplace les exemples ou vide la liste pour la masquer).
+- Si ton `data.js` en ligne est déjà rempli, garde-le : ajoute juste `stats` et `heroImage`, ou ignore-les (le site fonctionne sans).

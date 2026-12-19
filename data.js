@@ -8,6 +8,16 @@ window.CAPTN = {
   tagline: "On commente les tournois esport en direct sur Twitch.",
   intro: "CAPTN est une équipe de casters. On diffuse des tournois en live avec notre propre habillage, et on met les rediffusions sur YouTube.",
 
+  // Image de fond de l’accueil (optionnel) : mets une photo dans assets/ et écris son nom, ex: "hero.jpg". Laisse "" sinon.
+  heroImage: "",
+
+  // Chiffres clés de l’accueil. EXEMPLE : remplace par tes vrais chiffres, ou vide la liste pour la masquer.
+  stats: [
+    { value: "10+", label: "casts réalisés" },
+    { value: "3", label: "casters dans l’équipe" },
+    { value: "100 %", label: "en français" }
+  ],
+
   // Remplace les "#" par tes vrais liens quand tu les as
   links: {
     twitch: "#",
