@@ -1,0 +1,46 @@
+/* ============================================================
+   CAPTN – TOUT LE CONTENU DU SITE EST ICI.
+   Pour modifier le site, change simplement les textes ci-dessous.
+   (Les exemples marqués "EXEMPLE" sont à remplacer.)
+   ============================================================ */
+window.CAPTN = {
+  name: "CAPTN",
+  tagline: "On commente les tournois esport en direct sur Twitch.",
+  intro: "CAPTN est une équipe de casters. On diffuse des tournois en live avec notre propre habillage, et on met les rediffusions sur YouTube.",
+
+  // Remplace les "#" par tes vrais liens quand tu les as
+  links: {
+    twitch: "#",
+    youtube: "#",
+    discord: "#",
+    x: "#",
+    email: "contact@exemple.com",
+    formRecrutement: "#"   // lien de ton Google Form (gratuit)
+  },
+
+  // Équipe : photo = nom d'un fichier dans le dossier assets (ex: "alex.jpg"), ou "" pour des initiales
+  team: [
+    { name: "Caster 1", role: "Caster principal", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" },
+    { name: "Caster 2", role: "Co-caster / Analyste", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" },
+    { name: "Caster 3", role: "Réalisation", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" }
+  ],
+
+  // Planning : date au format AAAA-MM-JJTHH:MM:00+01:00 (+01:00 en hiver, +02:00 en été)
+  // Les casts passés disparaissent tout seuls.
+  planning: [
+    { date: "2027-01-16T18:00:00+01:00", title: "EXEMPLE – Finale du tournoi", game: "Nom du jeu", link: "#" },
+    { date: "2027-01-23T20:00:00+01:00", title: "EXEMPLE – Qualifications", game: "Nom du jeu", link: "#" }
+  ],
+
+  // VOD : youtubeId = la fin du lien YouTube (youtube.com/watch?v=XXXXXXXXXXX)
+  vods: [
+    { title: "EXEMPLE – Cast de la finale", game: "Nom du jeu", date: "2026-12-12", youtubeId: "dQw4w9WgXcQ" }
+  ],
+
+  // Postes ouverts au recrutement
+  roles: [
+    { name: "Caster", desc: "Tu commentes les matchs en direct et tu fais vivre l'action." },
+    { name: "Co-caster / Analyste", desc: "Tu expliques les stratégies et tu analyses le jeu." },
+    { name: "Réalisateur·rice / Technique", desc: "Tu gères le stream : OBS, scènes, overlays." }
+  ]
+};
