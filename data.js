@@ -14,25 +14,28 @@ window.CAPTN = {
   // Chiffres clés de l’accueil. EXEMPLE : remplace par tes vrais chiffres, ou vide la liste pour la masquer.
   stats: [
     { value: "10+", label: "casts réalisés" },
-    { value: "3", label: "casters dans l’équipe" },
+    { value: "3", label: "casteurs dans l’équipe" },
     { value: "100 %", label: "en français" }
   ],
 
   // Remplace les "#" par tes vrais liens quand tu les as
   links: {
-    twitch: "#",
-    youtube: "#",
+    twitch: "https://www.twitch.tv/captn_rl",
+    youtube: "https://www.youtube.com/channel/UCeRL-oTBzykwa0rn1ZO0bHg",
     discord: "#",
-    x: "#",
+    x: "https://x.com/captnrl",
+    tiktok: "https://www.tiktok.com/@captnlive",
     email: "contact@exemple.com",
     formRecrutement: "#"   // lien de ton Google Form (gratuit)
   },
 
   // Équipe : photo = nom d'un fichier dans le dossier assets (ex: "alex.jpg"), ou "" pour des initiales
   team: [
-    { name: "Caster 1", role: "Caster principal", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" },
-    { name: "Caster 2", role: "Co-caster / Analyste", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" },
-    { name: "Caster 3", role: "Réalisation", bio: "EXEMPLE – Présente-toi en une phrase.", photo: "" }
+    { name: "Astozz", role: "Directeur", bio: "", photo: "" },
+    { name: "Ney", role: "Graphiste", bio: "", photo: "" },
+    { name: "Batoub", role: "Casteur", bio: "", photo: "" },
+    { name: "LewanYoshi", role: "Casteur", bio: "", photo: "" },
+    { name: "Vityx", role: "Casteur", bio: "", photo: "" }
   ],
 
   // Planning : date au format AAAA-MM-JJTHH:MM:00+01:00 (+01:00 en hiver, +02:00 en été)

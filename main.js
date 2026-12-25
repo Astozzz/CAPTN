@@ -10,7 +10,7 @@ $("site-header").innerHTML = `<div class="wrap bar"><a class="logo" href="index.
 <nav aria-label="Navigation principale">${pages.map(([h,t]) => `<a href="${h}"${h===cur?' aria-current="page"':''}>${t}</a>`).join("")}</nav>
 <a class="btn" href="${esc(D.links.twitch)}">En direct</a></div>`;
 $("site-footer").innerHTML = `<div class="wrap"><p class="foot-mark logo">${esc(D.name)}</p><div class="foot"><span>© ${new Date().getFullYear()} ${esc(D.name)}</span>
-<span><a href="${esc(D.links.twitch)}">Twitch</a><a href="${esc(D.links.youtube)}">YouTube</a><a href="${esc(D.links.discord)}">Discord</a><a href="${esc(D.links.x)}">X</a></span></div></div>`;
+<span><a href="${esc(D.links.twitch)}">Twitch</a><a href="${esc(D.links.youtube)}">YouTube</a><a href="${esc(D.links.discord)}">Discord</a><a href="${esc(D.links.x)}">X</a><a href="${esc(D.links.tiktok)}">TikTok</a></span></div></div>`;
 
 const upcoming = D.planning.filter(e => new Date(e.date) > Date.now()).sort((a,b) => new Date(a.date) - new Date(b.date));
 const castHTML = e => { const p = parts(e.date); return `<article class="cast"><div class="date"><b>${p.day}</b><span>${p.mon}</span></div><div><h3>${esc(e.title)}</h3><p class="when">${p.wd} à ${p.t}</p><p>${esc(e.game)}</p></div><a class="btn" href="${esc(e.link)}">Voir le stream</a></article>`; };
@@ -24,7 +24,7 @@ if ($("stats")) { const s = D.stats || []; if (s.length) $("stats").innerHTML = 
 if ($("latest")) $("latest").innerHTML = D.vods.slice(0,3).map(vodHTML).join("");
 if ($("planning")) $("planning").innerHTML = upcoming.length ? upcoming.map(castHTML).join("") : empty;
 if ($("vods")) $("vods").innerHTML = D.vods.length ? D.vods.map(vodHTML).join("") : `<p class="empty">Les replays arrivent bientôt.</p>`;
-if ($("team")) $("team").innerHTML = D.team.map(m => `<article class="member">${m.photo ? `<img alt="${esc(m.name)}" src="assets/${esc(m.photo)}">` : `<div class="initials" aria-hidden="true">${esc(m.name.slice(0,2))}</div>`}<div class="body"><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p></div></article>`).join("");
+if ($("team")) $("team").innerHTML = D.team.map(m => `<article class="member">${m.photo ? `<img alt="${esc(m.name)}" src="assets/${esc(m.photo)}">` : `<div class="initials" aria-hidden="true">${esc(m.name.slice(0,2))}</div>`}<div class="body"><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p>${m.bio ? `<p>${esc(m.bio)}</p>` : ""}</div></article>`).join("");
 if ($("roles")) $("roles").innerHTML = D.roles.map(r => `<article class="role-card"><h3>${esc(r.name)}</h3><p>${esc(r.desc)}</p></article>`).join("");
 if ($("apply")) $("apply").href = D.links.formRecrutement;
 if ($("mail")) { $("mail").href = "mailto:" + D.links.email; $("mail").textContent = D.links.email; }
